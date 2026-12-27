@@ -1,6 +1,6 @@
 <p align="center"><img src="images/banner.png" alt="Krona, a price checker for Path of Exile 1 and 2"></p>
 
-<p align="center">Hover an item, press <code>Ctrl+D</code>, see the price.</p>
+<p align="center">Hover an item in the game and press <code>Ctrl+D</code> to see its price.</p>
 
 <p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
 
@@ -14,9 +14,9 @@
 </tr>
 </table>
 
-Free, no ads. Works on Windows 10 and 11. You can add the other game later in the settings.
+Krona is free and has no ads. It runs on Windows 10 and 11, and you can add the other game later in the settings.
 
-## How to start
+## Setup
 
 1. Unpack the folder anywhere except `Program Files` and run `krona.exe`.
 2. If Windows shows a warning, click **More info → Run anyway**.
@@ -25,17 +25,15 @@ Free, no ads. Works on Windows 10 and 11. You can add the other game later in th
 
 You can change the keys in the settings.
 
-## What it does
+## Prices and maps
 
 <img align="top" src="images/panel.png" width="49%" alt="The price of an item"> <img align="top" src="images/map.png" width="49%" alt="Dangerous map mods">
 
-**Prices.** See what your item is worth and what similar ones sell for.
+The panel shows what your item is worth and what similar ones sell for. Press the same key on a map or a waystone, and Krona marks the mods that can kill you in red.
 
-**Maps.** Mods that can kill you are marked in red.
+## Add-ons
 
-## Extras
-
-None of this is on at first. Add what you want in **Add-ons**.
+These are off at first. You can add them in the **Add-ons** section of the Krona window.
 
 - **Act guide** tells you what to do in each campaign zone.
 - **Expedition** shows prices next to the rewards in PoE 2.
@@ -46,16 +44,16 @@ None of this is on at first. Add what you want in **Add-ons**.
 ## Questions
 
 **Nothing happens when I press Ctrl+D.**
-Close other price checkers, they may use the same key. Then check that the game is in Windowed Fullscreen.
+Close other price checkers, because they may use the same key, and check that the game is in Windowed Fullscreen.
 
 **I closed the window. Where is Krona?**
 It is still running. Click the crown near the clock to open it, or right-click the crown to exit.
 
 **How do I update?**
-When a new version is out, an **Update** button appears at the bottom of the window. Your settings stay.
+When a new version is out, an **Update** button appears at the bottom of the window. Updating keeps your settings.
 
 **Can I get banned?**
-Krona does not change the game or play for you. It copies the text of the item you point at. Then it looks up prices on the trade site, as other price checkers do. GGG has never officially approved any of them.
+Krona does not change the game or play for you. It copies the text of the item you point at and looks up prices on the trade site, as other price checkers do. GGG has never officially approved any of them.
 
 **Something is broken.**
 Report it in [Issues](https://github.com/dantedesin/Krona-PoE/issues), in English or Russian.
