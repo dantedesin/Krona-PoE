@@ -31,6 +31,10 @@ You can change the keys in the settings.
 
 The panel shows what your item is worth and what similar ones sell for. Press the same key on a map or a waystone, and Krona marks the mods that can kill you in red.
 
+<img src="images/compare.png" width="700" alt="A listing next to your own item">
+
+Point at the eye next to a listing to see that item beside yours. Green numbers are better than yours, red ones are worse.
+
 ## Add-ons
 
 These are off at first. You can add them in the **Add-ons** section of the Krona window.
@@ -38,6 +42,10 @@ These are off at first. You can add them in the **Add-ons** section of the Krona
 - **Act guide** tells you what to do in each campaign zone.
 - **Expedition** shows prices next to the rewards in PoE 2.
 - **Trade whispers** show who wants to buy what, and where the item is.
+- **Rune fitting** shows a PoE 2 item with any rune before you spend it, and which runes may raise its price.
+- **Dangerous map search** gives you a search string that highlights dangerous maps in your stash.
+
+<img src="images/runes.png" width="700" alt="Trying runes on a dagger">
 
 <img src="images/settings.png" width="600" alt="Add-ons in the Krona window">
 
