@@ -46,6 +46,7 @@ On its own Krona is only a price checker. Inventory prices, rune fitting, the st
 
 - **Act guide** tells you what to do in each campaign zone.
 - **Ritual** shows prices on the rewards in the PoE 2 ritual window and frames the best one.
+- **Labyrinth gems** show the price of each gem the Divine Font offers you in PoE 1, and the most expensive one is framed.
 - **Expedition** shows prices next to the rewards in PoE 2.
 - **Well of Souls** shows the tier of each modifier you are offered in PoE 2, with a star on the valuable ones.
 - **Trade whispers** show who wants to buy what, and where the item is.
@@ -73,9 +74,6 @@ It is still running. Click the crown near the clock to open it, or right-click t
 
 **How do I update?**
 When a new version is out, an **Update** button appears at the bottom of the window. Updating keeps your settings.
-
-**Can I get banned?**
-Krona does not change the game or play for you. One key press does one thing: it copies the text of the item you point at or takes one screenshot of the reward window. Then Krona looks up prices online, as other price checkers do. GGG has never officially approved any of them.
 
 **My antivirus blocks Krona.**
 Krona isn't signed yet, so an antivirus may not trust a new version. Check that you downloaded it from this page and send the name of the threat to [Issues](https://github.com/dantedesin/Krona-PoE/issues).
