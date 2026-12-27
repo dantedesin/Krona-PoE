@@ -14,7 +14,49 @@
 </tr>
 </table>
 
-Krona is free and has no ads. It runs on Windows 10 and 11, and you can add the other game later in the settings.
+Krona is free, with no ads and no paid version. It runs on Windows 10 and 11. The download is 5 to 6 MB, and you can add the other game later in the settings. [Setup](#setup) takes four steps.
+
+## Item prices
+
+<img src="images/panel.png" width="49%" alt="The price of an item">
+
+The panel shows what your item is worth and what similar ones sell for.
+
+<img src="images/compare.png" width="700" alt="A listing next to your own item">
+
+Point at the eye next to a listing to see that item beside yours. Green numbers are better than yours, red ones are worse.
+
+## Dangerous maps
+
+Press the same key on a map or a waystone, and Krona marks the mods that can kill you in red. To go through a whole stash tab, copy the search string from Krona and paste it into the stash search. The dangerous maps light up.
+
+<img src="images/map.png" width="49%" alt="Dangerous map mods">
+
+## Rune fitting
+
+See your PoE 2 item with any rune in it before you spend the rune. Krona also points out which runes may raise the price.
+
+<img src="images/runes.png" width="700" alt="Trying runes on a dagger">
+
+## Add-ons
+
+On its own Krona is only a price checker. Rune fitting, the stash search and the features below are add-ons. You download the ones you want in the **Add-ons** section of the Krona window and can remove them there later.
+
+- **Act guide** tells you what to do in each campaign zone.
+- **Expedition** shows prices next to the rewards in PoE 2.
+- **Trade whispers** show who wants to buy what, and where the item is.
+
+<img src="images/settings.png" width="600" alt="Add-ons in the Krona window">
+
+Krona is in English and Russian, and it reads items from a game client in either language.
+
+## Next version
+
+<img src="images/inventory.png" width="700" alt="Price tags in the PoE 2 inventory">
+
+The next version puts price tags in your PoE 2 inventory. Open it, and you see what each stack of currency or runes sells for as a whole, so you don't have to check items one by one. Gems and uniques get a tag too. At the stash the tags appear when you press `Ctrl`.
+
+The PoE 2 ritual window will show a price on each reward and frame the best one. In the Well of Souls you will see the tier of every modifier you are offered, with a star on the valuable ones.
 
 ## Setup
 
@@ -24,30 +66,6 @@ Krona is free and has no ads. It runs on Windows 10 and 11, and you can add the 
 4. Hover an item and press `Ctrl+D`. `Esc` closes the panel.
 
 You can change the keys in the settings.
-
-## Prices and maps
-
-<img align="top" src="images/panel.png" width="49%" alt="The price of an item"> <img align="top" src="images/map.png" width="49%" alt="Dangerous map mods">
-
-The panel shows what your item is worth and what similar ones sell for. Press the same key on a map or a waystone, and Krona marks the mods that can kill you in red.
-
-<img src="images/compare.png" width="700" alt="A listing next to your own item">
-
-Point at the eye next to a listing to see that item beside yours. Green numbers are better than yours, red ones are worse.
-
-## Add-ons
-
-These are off at first. You can add them in the **Add-ons** section of the Krona window.
-
-- **Act guide** tells you what to do in each campaign zone.
-- **Expedition** shows prices next to the rewards in PoE 2.
-- **Trade whispers** show who wants to buy what, and where the item is.
-- **Rune fitting** shows a PoE 2 item with any rune before you spend it, and which runes may raise its price.
-- **Dangerous map search** gives you a search string that highlights dangerous maps in your stash.
-
-<img src="images/runes.png" width="700" alt="Trying runes on a dagger">
-
-<img src="images/settings.png" width="600" alt="Add-ons in the Krona window">
 
 ## Questions
 
@@ -61,11 +79,11 @@ It is still running. Click the crown near the clock to open it, or right-click t
 When a new version is out, an **Update** button appears at the bottom of the window. Updating keeps your settings.
 
 **Can I get banned?**
-Krona does not change the game or play for you. It copies the text of the item you point at and looks up prices on the trade site, as other price checkers do. GGG has never officially approved any of them.
+Krona does not change the game or play for you. One key press does one thing: it copies the text of the item you point at or takes one screenshot of the reward window. Then Krona looks up prices online, as other price checkers do. GGG has never officially approved any of them.
 
 **Something is broken.**
 Report it in [Issues](https://github.com/dantedesin/Krona-PoE/issues), in English or Russian.
 
 ---
 
-<sub>This product isn't affiliated with or endorsed by Grinding Gear Games in any way. Sellers and prices in the screenshots are made up.</sub>
+<sub>This product isn't affiliated with or endorsed by Grinding Gear Games in any way. Sellers and listings in the screenshots are made up, and prices change every day.</sub>
