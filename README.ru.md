@@ -28,7 +28,7 @@
 
 ## Что умеет
 
-<img align="top" src="images/ru/panel.png" width="345" alt="Цена предмета"> <img align="top" src="images/ru/map.png" width="345" alt="Опасные моды карты">
+<img align="top" src="images/ru/panel.png" width="49%" alt="Цена предмета"> <img align="top" src="images/ru/map.png" width="49%" alt="Опасные моды карты">
 
 **Цены.** Видно, сколько стоит ваш предмет и за сколько продают похожие.
 

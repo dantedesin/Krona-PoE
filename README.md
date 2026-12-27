@@ -27,7 +27,7 @@ You can change the keys in the settings.
 
 ## What it does
 
-<img align="top" src="images/panel.png" width="345" alt="The price of an item"> <img align="top" src="images/map.png" width="345" alt="Dangerous map mods">
+<img align="top" src="images/panel.png" width="49%" alt="The price of an item"> <img align="top" src="images/map.png" width="49%" alt="Dangerous map mods">
 
 **Prices.** See what your item is worth and what similar ones sell for.
 
