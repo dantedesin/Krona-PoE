@@ -1,5 +1,7 @@
 <p align="center"><img src="images/ru/banner.png" alt="Krona, прайс-чекер для Path of Exile 1 и 2"></p>
 
+<h1 align="center">Krona, прайс-чекер для Path of Exile 1 и 2</h1>
+
 <p align="center">Наведите курсор на предмет, нажмите <code>Ctrl+D</code> и увидите цену.</p>
 
 <p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
@@ -8,7 +10,7 @@
 
 <p align="center"><a href="https://github.com/dantedesin/Krona-PoE/releases/latest/download/Krona-Setup.exe"><img src="images/ru/get-all.png" width="33%" alt="Скачать Krona"></a></p>
 
-Krona бесплатная, без рекламы и платной версии. Работает на Windows 10 и 11. Игры вы выбираете при [установке](#как-начать), вторую можно добавить потом в настройках.
+Krona — бесплатный оверлей для проверки цен в PoE 1 и PoE 2, без рекламы и платной версии. Работает на Windows 10 и 11. Игры вы выбираете при [установке](#как-начать), вторую можно добавить потом в настройках.
 
 ## Цены в инвентаре
 

@@ -1,5 +1,7 @@
 <p align="center"><img src="images/banner.png" alt="Krona, a price checker for Path of Exile 1 and 2"></p>
 
+<h1 align="center">Krona, a price checker for Path of Exile 1 and 2</h1>
+
 <p align="center">Hover an item in the game and press <code>Ctrl+D</code> to see its price.</p>
 
 <p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
@@ -8,7 +10,7 @@
 
 <p align="center"><a href="https://github.com/dantedesin/Krona-PoE/releases/latest/download/Krona-Setup.exe"><img src="images/get-all.png" width="33%" alt="Download Krona"></a></p>
 
-Krona is free, with no ads and no paid version. It runs on Windows 10 and 11. You pick your games during [setup](#setup) and can add the other one later in the settings.
+Krona is a free price check overlay for PoE 1 and PoE 2, with no ads and no paid version. It runs on Windows 10 and 11. You pick your games during [setup](#setup) and can add the other one later in the settings.
 
 ## Inventory prices
 
