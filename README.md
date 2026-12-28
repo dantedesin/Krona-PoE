@@ -36,11 +36,13 @@ It also lists the quest rewards and gems of each act and reminds you of them in 
 
 <img src="images/tasks.png" width="700" alt="Quest rewards of an act">
 
-## Dangerous maps
+## Map search
 
-Press the same key on a map or a waystone, and Krona marks the mods that can kill you in red. To go through a whole stash tab, copy the search string from Krona and paste it into the stash search. The dangerous maps light up.
+Mark the map mods you want and the ones your build can't handle. Krona turns them into a search string. Paste it into the stash search, and the maps that suit you light up.
 
-<img src="images/map.png" width="49%" alt="Dangerous map mods">
+<img src="images/maps.png" width="700" alt="Map search in the Krona window">
+
+You can also set the tier, the pack size or the kind of map, keep a preset for each build, and open the same search on the trade site. When you press `Ctrl+D` on a map or a waystone, your marks are shown next to its mods.
 
 ## Rune fitting
 
@@ -62,6 +64,7 @@ On its own Krona is only a price checker. The rest are add-ons: open the Krona w
 - **Expedition** shows prices next to the rewards in PoE 2.
 - **Well of Souls** shows the tier of each modifier you are offered in PoE 2.
 - **Rune fitting** shows your PoE 2 item with any rune in it.
+- **Map search** finds the maps you want in your stash or on the trade site.
 - **Trade whispers** show who wants to buy what, and where the item is.
 
 Krona is in English and Russian, and it reads items from a game client in either language.
@@ -84,7 +87,7 @@ Close other price checkers, because they may use the same key, and check that th
 It is still running. Click the crown near the clock to open it, or right-click the crown to exit.
 
 **How do I update?**
-When a new version is out, an **Update** button appears at the bottom of the window. Updating keeps your settings.
+Krona updates itself. It looks for a new version when it starts and when you open the game, and installs it while its windows are closed. Your settings stay. To turn this off, open **Settings** in the Krona window. If you have version 0.7.0 or older, click **Update** at the bottom of the window once.
 
 **My antivirus blocks Krona.**
 Krona isn't signed yet, so an antivirus may not trust a new version. Check that you downloaded it from this page and send the name of the threat to [Issues](https://github.com/dantedesin/Krona-PoE/issues).
