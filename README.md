@@ -89,6 +89,9 @@ It is still running. Click the crown near the clock to open it, or right-click t
 **How do I update?**
 Krona updates itself. It looks for a new version when it starts and when you open the game, and installs it while its windows are closed. Your settings stay. To turn this off, open **Settings** in the Krona window. If you have version 0.7.0 or older, click **Update** at the bottom of the window once.
 
+**How do I remove Krona?**
+In Windows, open **Settings → Apps → Installed apps**, find Krona and click **Uninstall**. Your settings stay in the folder unless you tick the box to remove them too.
+
 **My antivirus blocks Krona.**
 Krona isn't signed yet, so an antivirus may not trust a new version. Check that you downloaded it from this page and send the name of the threat to [Issues](https://github.com/dantedesin/Krona-PoE/issues).
 
