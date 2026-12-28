@@ -1,16 +1,14 @@
-<p align="center"><img src="images/banner.png" alt="Krona, a price checker for Path of Exile 1 and 2"></p>
+<img src="images/banner.png" alt="Krona, a price checker for Path of Exile 1 and 2">
 
-<h1 align="center">Krona, a price checker for Path of Exile 1 and 2</h1>
+# Krona, a price checker for Path of Exile 1 and 2
 
-<p align="center">Hover an item in the game and press <code>Ctrl+D</code> to see its price.</p>
+**English** | [Русский](README.ru.md)
 
-<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
+Hover an item in the game and press `Ctrl+D` to see its price.
 
-## Download
+<a href="https://github.com/dantedesin/Krona-PoE/releases/latest/download/Krona-Setup.exe"><img src="images/get-all.png" width="300" alt="Download Krona for Windows"></a>
 
-<p align="center"><a href="https://github.com/dantedesin/Krona-PoE/releases/latest/download/Krona-Setup.exe"><img src="images/get-all.png" width="33%" alt="Download Krona"></a></p>
-
-Krona is a free price check overlay for PoE 1 and PoE 2, with no ads and no paid version. It runs on Windows 10 and 11. You pick your games during [setup](#setup) and can add the other one later in the settings.
+Krona is a free price check overlay for PoE 1 and PoE 2, with no ads and no paid version. It runs on Windows 10 and 11. You pick your games during [setup](#setup) and can add the other one later.
 
 ## Inventory prices
 
@@ -28,6 +26,16 @@ The panel shows what your item is worth and what similar ones sell for.
 
 Point at the eye next to a listing to see that item beside yours. Green numbers are better than yours, red ones are worse.
 
+## Campaign plan
+
+Paste a build from Path of Building, pobb.in, Maxroll or poe.ninja. Krona shows its passive tree act by act: white is what to take now, grey is what you already have, black is what to drop.
+
+<img src="images/tree.png" width="700" alt="The passive tree of a build, act by act">
+
+It also lists the quest rewards and gems of each act and reminds you of them in the right zone. Paste the text of a guide, and Krona finds the rewards it recommends.
+
+<img src="images/tasks.png" width="700" alt="Quest rewards of an act">
+
 ## Dangerous maps
 
 Press the same key on a map or a waystone, and Krona marks the mods that can kill you in red. To go through a whole stash tab, copy the search string from Krona and paste it into the stash search. The dangerous maps light up.
@@ -42,16 +50,19 @@ See your PoE 2 item with any rune in it before you spend the rune. Krona also po
 
 ## Add-ons
 
-On its own Krona is only a price checker. Inventory prices, rune fitting, the stash search and the features below are add-ons. You download the ones you want in the **Add-ons** section of the Krona window and can remove them there later.
+On its own Krona is only a price checker. The rest are add-ons: open the Krona window, pick a game and click the ones you want. Each has its own page with settings, and you can remove it there.
 
+<img src="images/hub.png" width="700" alt="The Krona window with add-ons">
+
+- **Campaign plan** keeps quest rewards, gems and the passive tree of your build.
 - **Act guide** tells you what to do in each campaign zone.
-- **Ritual** shows prices on the rewards in the PoE 2 ritual window and frames the best one.
-- **Labyrinth gems** show the price of each gem the Divine Font offers you in PoE 1, and the most expensive one is framed.
+- **Inventory prices** put price tags on currency, runes and uniques in PoE 2.
+- **Ritual** shows prices on the PoE 2 rewards and frames the best one.
+- **Labyrinth gems** show the price of each gem the Divine Font offers you in PoE 1.
 - **Expedition** shows prices next to the rewards in PoE 2.
-- **Well of Souls** shows the tier of each modifier you are offered in PoE 2, with a star on the valuable ones.
+- **Well of Souls** shows the tier of each modifier you are offered in PoE 2.
+- **Rune fitting** shows your PoE 2 item with any rune in it.
 - **Trade whispers** show who wants to buy what, and where the item is.
-
-<img src="images/settings.png" width="600" alt="Add-ons in the Krona window">
 
 Krona is in English and Russian, and it reads items from a game client in either language.
 
@@ -62,7 +73,7 @@ Krona is in English and Russian, and it reads items from a game client in either
 3. In the game, turn on **Windowed Fullscreen**.
 4. Hover an item and press `Ctrl+D`. `Esc` closes the panel.
 
-You can change the keys in the settings.
+You can change the keys in the Krona window.
 
 ## Questions
 
