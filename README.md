@@ -10,11 +10,11 @@ Hover an item in the game and press `Ctrl+D` to see its price.
 
 Krona is a free price check overlay for PoE 1 and PoE 2, with no ads and no paid version. It runs on Windows 10 and 11. You pick your games during [setup](#setup) and can add the other one later.
 
-## Inventory prices
+## Inventory and stash prices
 
 <img src="images/inventory.png" width="700" alt="Price tags in the PoE 2 inventory">
 
-Open your PoE 2 inventory and you see what each stack of currency or runes sells for as a whole, so you don't have to check items one by one. Gems and uniques get a tag too. At the stash the tags appear when you press `Ctrl`.
+Open your inventory and you see what each stack of currency sells for as a whole, so you don't have to check items one by one. Unique items get a tag too. With the stash open, press `Ctrl` to price the tab in front of you as well. This works in PoE 1 and PoE 2.
 
 ## Item prices
 
@@ -58,7 +58,7 @@ On its own Krona is only a price checker. The rest are add-ons: open the Krona w
 
 - **Campaign plan** keeps quest rewards, gems and the passive tree of your build.
 - **Act guide** tells you what to do in each campaign zone.
-- **Inventory prices** put price tags on currency, runes and uniques in PoE 2.
+- **Inventory prices** put price tags on currency and uniques in your inventory and stash.
 - **Ritual** shows prices on the PoE 2 rewards and frames the best one.
 - **Labyrinth gems** show the price of each gem the Divine Font offers you in PoE 1.
 - **Expedition** shows prices next to the rewards in PoE 2.
