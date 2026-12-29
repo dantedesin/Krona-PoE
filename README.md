@@ -32,7 +32,7 @@ Paste a build from Path of Building, pobb.in, Maxroll or poe.ninja. Krona shows 
 
 <img src="images/tree.png" width="700" alt="The passive tree of a build, act by act">
 
-It also lists the quest rewards and gems of each act and reminds you of them in the right zone. Paste the text of a guide, and Krona finds the rewards it recommends.
+It also lists the quest rewards and gems of each act and reminds you of them in the right zone and in your hideout. Paste the text of a guide, and Krona finds the rewards it recommends.
 
 <img src="images/tasks.png" width="700" alt="Quest rewards of an act">
 
@@ -87,7 +87,7 @@ Close other price checkers, because they may use the same key, and check that th
 It is still running. Click the crown near the clock to open it, or right-click the crown to exit.
 
 **How do I update?**
-Krona updates itself. It looks for a new version when it starts and when you open the game, and installs it while its windows are closed. Your settings stay. To turn this off, open **Settings** in the Krona window. If you have version 0.7.0 or older, click **Update** at the bottom of the window once.
+Krona updates itself. It looks for a new version when it starts and when you open the game, and installs it while its windows are closed. Your settings stay. To check right away, open **Settings** in the Krona window and click **Check for updates**. Automatic updates are turned off there too. If you have version 0.7.0 or older, click **Update** at the bottom of the window once.
 
 **How do I remove Krona?**
 In Windows, open **Settings → Apps → Installed apps**, find Krona and click **Uninstall**. Your settings stay in the folder unless you tick the box to remove them too.
