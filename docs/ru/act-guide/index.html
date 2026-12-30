@@ -64,14 +64,17 @@
 </div></footer>
 <script>(()=>{const pages=new Map,tabs=document.getElementById("tabs"),links=[...tabs.querySelectorAll("a")],key=u=>u.split("#")[0];
 const load=u=>{u=key(u);if(!pages.has(u))pages.set(u,fetch(u).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>new DOMParser().parseFromString(t,"text/html")).catch(e=>{pages.delete(u);throw e}));return pages.get(u)};
-const show=async(u,scroll)=>{const d=await load(u),n=d.getElementById("feature");if(!n)throw 0;const put=()=>{document.getElementById("feature").replaceWith(document.importNode(n,true));document.title=d.title;
-const id=n.dataset.id;links.forEach(a=>a.dataset.id===id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+const mark=id=>links.forEach(a=>a.dataset.id===id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));let want=0;
+const show=async(u,scroll)=>{const my=++want,to=links.find(a=>key(a.href)===key(u));to&&mark(to.dataset.id);let d;try{d=await load(u)}catch(e){if(my!==want)return;throw e}if(my!==want)return;
+const n=d.getElementById("feature");if(!n)throw 0;const put=()=>{document.getElementById("feature").replaceWith(document.importNode(n,true));document.title=d.title;
+const id=n.dataset.id;mark(id);
 d.querySelectorAll(".langs a").forEach((a,i)=>document.querySelectorAll(".langs a")[i].setAttribute("href",a.getAttribute("href")));
 const on=links.find(a=>a.dataset.id===id),box=on.closest("ul");box.scrollTo({left:on.parentNode.offsetLeft-box.offsetLeft-(box.clientWidth-on.offsetWidth)/2,behavior:"smooth"})};
-document.startViewTransition&&!matchMedia("(prefers-reduced-motion:reduce)").matches?await document.startViewTransition(put).updateCallbackDone:put();
-if(scroll){const y=tabs.getBoundingClientRect().top;if(y<0||y>innerHeight*.6)tabs.scrollIntoView();document.getElementById("feature").focus({preventScroll:true})}};
-links.forEach(a=>{a.addEventListener("pointerenter",()=>load(a.href).catch(()=>{}));a.addEventListener("click",e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();show(a.href,1).then(()=>history.pushState({krona:1},"",a.href)).catch(()=>location.assign(a.href))})});
+if(document.startViewTransition&&!matchMedia("(prefers-reduced-motion:reduce)").matches){const t=document.startViewTransition(put);t.ready.catch(()=>{});await t.updateCallbackDone}else put();if(my!==want)return;
+if(scroll){const y=tabs.getBoundingClientRect().top;if(y<0||y>innerHeight*.6)tabs.scrollIntoView();document.getElementById("feature").focus({preventScroll:true})}return 1};
+links.forEach(a=>{a.addEventListener("pointerenter",()=>load(a.href).catch(()=>{}));a.addEventListener("click",e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();show(a.href,1).then(ok=>ok&&history.pushState({krona:1},"",a.href)).catch(()=>location.assign(a.href))})});
 history.replaceState({krona:1},"");addEventListener("popstate",e=>{e.state&&show(location.href).catch(()=>location.reload())});
+addEventListener("load",()=>{if(!(navigator.connection&&navigator.connection.saveData))(window.requestIdleCallback||setTimeout)(()=>links.forEach(a=>load(a.href).catch(()=>{})))});
 const on=tabs.querySelector("[aria-current]");if(on){const b=on.closest("ul");b.scrollLeft=on.parentNode.offsetLeft-b.offsetLeft-(b.clientWidth-on.offsetWidth)/2}})()</script>
 </body>
 </html>
