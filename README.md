@@ -4,6 +4,8 @@
 
 **English** | [Русский](README.ru.md)
 
+[Site with guides](https://dantedesin.github.io/Krona-PoE/)
+
 Hover an item in the game and press `Ctrl+D` to see its price.
 
 <a href="https://github.com/dantedesin/Krona-PoE/releases/latest/download/Krona-Setup.exe"><img src="images/get-all.png" width="300" alt="Download Krona for Windows"></a>
@@ -56,16 +58,16 @@ On its own Krona is only a price checker. The rest are add-ons: open the Krona w
 
 <img src="images/hub.png" width="700" alt="The Krona window with add-ons">
 
-- **Campaign plan** keeps quest rewards, gems and the passive tree of your build.
-- **Act guide** tells you what to do in each campaign zone.
-- **Inventory prices** put price tags on currency and uniques in your inventory and stash.
-- **Ritual** shows prices on the PoE 2 rewards and frames the best one.
-- **Labyrinth gems** show the price of each gem the Divine Font offers you in PoE 1.
-- **Expedition** shows prices next to the rewards in PoE 2.
-- **Well of Souls** shows the tier of each modifier you are offered in PoE 2.
-- **Rune fitting** shows your PoE 2 item with any rune in it.
-- **Map search** finds the maps you want in your stash or on the trade site.
-- **Trade whispers** show who wants to buy what, and where the item is.
+- **[Campaign plan](https://dantedesin.github.io/Krona-PoE/campaign-plan/)** keeps quest rewards, gems and the passive tree of your build.
+- **[Act guide](https://dantedesin.github.io/Krona-PoE/act-guide/)** tells you what to do in each campaign zone.
+- **[Inventory prices](https://dantedesin.github.io/Krona-PoE/stash-prices/)** put price tags on currency and uniques in your inventory and stash.
+- **[Ritual](https://dantedesin.github.io/Krona-PoE/poe2-ritual/)** shows prices on the PoE 2 rewards and frames the best one.
+- **[Labyrinth gems](https://dantedesin.github.io/Krona-PoE/poe1-labyrinth/)** show the price of each gem the Divine Font offers you in PoE 1.
+- **[Expedition](https://dantedesin.github.io/Krona-PoE/poe2-expedition/)** shows prices next to the rewards in PoE 2.
+- **[Well of Souls](https://dantedesin.github.io/Krona-PoE/poe2-well-of-souls/)** shows the tier of each modifier you are offered in PoE 2.
+- **[Rune fitting](https://dantedesin.github.io/Krona-PoE/poe2-runes/)** shows your PoE 2 item with any rune in it.
+- **[Map search](https://dantedesin.github.io/Krona-PoE/map-search/)** finds the maps you want in your stash or on the trade site.
+- **[Trade whispers](https://dantedesin.github.io/Krona-PoE/trade-whispers/)** show who wants to buy what, and where the item is.
 
 Krona is in English and Russian, and it reads items from a game client in either language.
 
