@@ -44,7 +44,7 @@ Mark the map mods you want and the ones your build can't handle. Krona turns the
 
 <img src="images/maps.png" width="700" alt="Map search in the Krona window">
 
-You can also set the tier, the pack size or the kind of map, keep a preset for each build, and open the same search on the trade site. When you press `Ctrl+D` on a map or a waystone, your marks are shown next to its mods.
+You can also set the tier, the pack size or the kind of map, keep a preset for each build, and open the same search on the trade site. Press `Ctrl+D` on a map or a waystone, and Krona searches for others that give as much: item rarity, pack size, monster rarity and the rest.
 
 ## Rune fitting
 
