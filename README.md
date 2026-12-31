@@ -46,6 +46,12 @@ Mark the map mods you want and the ones your build can't handle. Krona turns the
 
 You can also set the tier, the pack size or the kind of map, keep a preset for each build, and open the same search on the trade site. Press `Ctrl+D` on a map or a waystone, and Krona searches for others that give as much: item rarity, pack size, monster rarity and the rest.
 
+## Expedition in PoE 2
+
+Krona puts a price next to every reward in the Expedition book and frames five runes worth looking for. Opulent and Power are tier 1 in gold, Bond and Death are tier 2 in green, Rebirth is tier 3 in blue.
+
+<img src="images/expedition.png" width="700" alt="The Expedition book without the frames and with them">
+
 ## Rune fitting
 
 See your PoE 2 item with any rune in it before you spend the rune. Krona also points out which runes may raise the price.
@@ -63,7 +69,7 @@ On its own Krona is only a price checker. The rest are add-ons: open the Krona w
 - **[Inventory prices](https://dantedesin.github.io/Krona-PoE/stash-prices/)** put price tags on currency and uniques in your inventory and stash.
 - **[Ritual](https://dantedesin.github.io/Krona-PoE/poe2-ritual/)** shows prices on the PoE 2 rewards and frames the best one.
 - **[Labyrinth gems](https://dantedesin.github.io/Krona-PoE/poe1-labyrinth/)** show the price of each gem the Divine Font offers you in PoE 1.
-- **[Expedition](https://dantedesin.github.io/Krona-PoE/poe2-expedition/)** shows prices next to the rewards in PoE 2.
+- **[Expedition](https://dantedesin.github.io/Krona-PoE/poe2-expedition/)** shows prices next to the rewards in PoE 2 and frames the best runes.
 - **[Well of Souls](https://dantedesin.github.io/Krona-PoE/poe2-well-of-souls/)** shows the tier of each modifier you are offered in PoE 2.
 - **[Rune fitting](https://dantedesin.github.io/Krona-PoE/poe2-runes/)** shows your PoE 2 item with any rune in it.
 - **[Map search](https://dantedesin.github.io/Krona-PoE/map-search/)** finds the maps you want in your stash or on the trade site.
