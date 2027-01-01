@@ -28,6 +28,12 @@ The panel shows what your item is worth and what similar ones sell for.
 
 Point at the eye next to a listing to see that item beside yours. Green numbers are better than yours, red ones are worse.
 
+<img src="images/profiles.png" width="49%" alt="A modifier with its range and item level, and your own search profiles">
+
+Point at a modifier to see its name, the range of its tier and the item level it needs. Crafters can tell from that which tiers the item can still roll.
+
+You can keep your own search profiles too. Pick the modifiers that matter to you, press **+** and save them. Krona will search similar items the same way, or open them with that profile at once.
+
 ## Campaign plan
 
 Paste a build from Path of Building, pobb.in, Maxroll or poe.ninja. Krona shows its passive tree act by act: white is what to take now, grey is what you already have, black is what to drop.
