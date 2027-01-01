@@ -50,11 +50,11 @@ You can also set the tier, the pack size or the kind of map, keep a preset for e
 
 Krona puts a price next to every reward in the Expedition book and frames five runes worth looking for. Opulent and Power are tier 1 in gold, Bond and Death are tier 2 in green, Rebirth is tier 3 in blue.
 
-<img src="images/expedition.png" width="700" alt="The Expedition book without the frames and with them">
+<img src="images/expedition.png" width="700" alt="The Expedition book without Krona and with it">
 
 ## Rune fitting
 
-See your PoE 2 item with any rune in it before you spend the rune. Krona also points out which runes may raise the price.
+See your PoE 2 weapon or armour with any rune in it before you spend the rune. It doesn’t need a socket yet: choose how many it has and put a rune in each. Krona also points out which runes may raise the price.
 
 <img src="images/runes.png" width="700" alt="Trying runes on a dagger">
 
